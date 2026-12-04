@@ -194,4 +194,14 @@ input::-webkit-inner-spin-button {
     font-size: 20px;
     margin-top: 12px;
   }
+
+/* Logo principal */
+.logo {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
 }
