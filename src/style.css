@@ -1,0 +1,197 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0b0812;
+  color: #f5efff;
+  text-align: center;
+  margin-top: 8rem;
+}
+
+.titulo {
+  font-size: 90px;
+  color: #c084fc;
+  text-shadow:
+    0 0 8px rgba(168, 85, 247, 0.7),
+    0 0 20px rgba(168, 85, 247, 0.4);
+}
+
+.inputNumero {
+  width: 25%;
+  height: 2rem;
+  padding: 10px 12px;
+  background-color: #191323;
+  color: #ffffff;
+  border: 1px solid #7040a5;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.inputNumero:focus {
+  border-color: #c084fc;
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.5);
+}
+
+.inputNumero::placeholder {
+  color: #a99bb8;
+}
+
+.botones {
+  width: 500px;
+  margin: auto;
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: .8rem;
+  width: 140px;
+  font-size: 1.2rem;
+  margin: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* Botón analizar: morado */
+.btnAnalizar {
+  background-color: #9333ea;
+  color: white;
+  box-shadow:
+    0 0 4px #9333ea,
+    0 0 9px #9333ea,
+    0 0 15px #9333ea,
+    0 0 35px rgba(147, 51, 234, 0.4);
+}
+
+.btnAnalizar:hover {
+  background-color: #a855f7;
+  box-shadow:
+    0 0 10px #a855f7,
+    0 0 20px #a855f7,
+    0 0 40px #a855f7,
+    0 0 70px rgba(168, 85, 247, 0.6);
+  transform: scale(1.05);
+}
+
+/* Botón cancelar: morado oscuro */
+.btnCancelar {
+  background-color: #4c1d95;
+  color: white;
+  box-shadow:
+    0 0 4px #6b21a8,
+    0 0 9px #6b21a8,
+    0 0 15px #6b21a8,
+    0 0 35px rgba(107, 33, 168, 0.4);
+}
+
+.btnCancelar:hover {
+  background-color: #6b21a8;
+  box-shadow:
+    0 0 10px #9333ea,
+    0 0 20px #9333ea,
+    0 0 40px #9333ea,
+    0 0 70px rgba(147, 51, 234, 0.6);
+  transform: scale(1.05);
+}
+
+.resultado {
+  margin: auto;
+  margin-top: 1.5rem;
+  width: 30%;
+  height: 400px;
+}
+
+.resultado strong {
+  color: #c084fc;
+}
+
+.cargando {
+  display: none;
+  margin: auto;
+  width: 80%;
+  padding: 10px;
+  text-align: center;
+  font-size: 20px;
+  margin-top: 12px;
+  color: #c084fc;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+  appearance: none;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  body {
+    font-family: sans-serif;
+    background: #0b0812;
+    color: #f5efff;
+    text-align: center;
+    margin-top: 7rem;
+  }
+
+  .titulo {
+    font-size: 45px;
+  }
+
+  .inputNumero {
+    width: 65%;
+    height: 2rem;
+    padding: 10px 12px;
+    background-color: #191323;
+    color: #ffffff;
+    border: 1px solid #7040a5;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .botones {
+    width: 65%;
+    margin: auto;
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+  }
+
+  button {
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: .5rem;
+    width: 100px;
+    font-size: 1rem;
+    margin: 1rem;
+  }
+
+  .resultado {
+    margin: auto;
+    margin-top: 1.5rem;
+    width: 90%;
+    height: 350px;
+  }
+
+  .cargando {
+    display: none;
+    margin: auto;
+    width: 70%;
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 12px;
+  }
+}
